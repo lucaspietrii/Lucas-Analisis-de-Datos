@@ -23,3 +23,12 @@ Mi nombre es Lucas Pietri, estudiante de 5to año de Ingenieria en Innovacion y 
 | :--- | :--- | :--- | :--- | :--- |
 | **Telescopio Square Kilometer Array (SKA)** | Proyecto de astronomía a largo plazo que generará volúmenes masivos de datos | Pendiente | [Sitio oficial SKA](https://www.skatelescope.org/the-ska-project/) | — |
 | **Telescopio Espacial James Webb (JWST)** | Proyecto de astronomía a largo plazo con altísimos volúmenes de datos durante su vida útil | Pendiente | [NASA — Misión Webb](https://www.nasa.gov/mission_pages/webb/main/index.html) | — |
+
+## 👀 Proyectos de Referencia (para revisar)
+
+**Estados:** `Pendiente` · `En revisión` · `Revisado`
+
+| Proyecto | Autor | Enfoque / Herramientas | Estado | Enlace | Notas propias |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **MovieLens Recommendation Systems** | James Le | Sistemas de recomendación en Python (Jupyter Notebook) | Pendiente | [Ver repo](https://github.com/khanhnamle1994/movielens) | — |
+| **Spotify Artists Analysis** | James Le | Análisis exploratorio y visualización con la API de Spotify (R) | Pendiente | [Ver repo](https://github.com/khanhnamle1994/spotify-artists-analysis) | — |
