@@ -14,3 +14,12 @@ Mi nombre es Lucas Pietri, estudiante de 5to año de Ingenieria en Innovacion y 
 | **Código / Python** | Ninguno | Próximo módulo | — |
 | **Pensamiento crítico** | Básico | Formulación de preguntas de negocio y definición de datos | — |
 | **Presentación y comunicación** | Básico | Síntesis de hallazgos y resúmenes | — |
+
+## 🚀 Proyectos de Desafío y Práctica
+
+**Estados:** `Pendiente` · `En curso` · `Completado`
+
+| Proyecto | Descripción | Estado | Enlace / Referencia | Evidencia en este repo |
+| :--- | :--- | :--- | :--- | :--- |
+| **Telescopio Square Kilometer Array (SKA)** | Proyecto de astronomía a largo plazo que generará volúmenes masivos de datos | Pendiente | [Sitio oficial SKA](https://www.skatelescope.org/the-ska-project/) | — |
+| **Telescopio Espacial James Webb (JWST)** | Proyecto de astronomía a largo plazo con altísimos volúmenes de datos durante su vida útil | Pendiente | [NASA — Misión Webb](https://www.nasa.gov/mission_pages/webb/main/index.html) | — |
